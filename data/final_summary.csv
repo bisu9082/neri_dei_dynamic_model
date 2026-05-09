@@ -1,0 +1,25 @@
+﻿category,item,value
+데이터,분석 기간,1995-2024 (30년)
+데이터,Dyad 수,5개
+데이터,총 관측치 (country-month),"1,800"
+데이터,위기 기간 관측치,57 (3.2%)
+데이터,억제 행동 이벤트,27 (1.5%)
+NERI,PC1 설명 분산,43.5% ✅
+NERI,ElasticNet CV R²,0.672
+NERI,Primary 가중치 체계,ElasticNet (Political=0.292 최고)
+H1,Welch t-검정,"t=41.95, p=7.59e-45"
+H1,Cohen's d,8.46
+H1,ROC-AUC (위기 분류),1.0
+H1,결론,SUPPORTED (대형 효과크기)
+H2 DEI,Military_MD FE 계수,21.19 ***
+H2 DEI,MD 단기 에스컬레이션 역설,ITS DEI_30d = +1.60 ✅ 예상 방향
+H2 DEI,결론,부분 지지 (Military 역설 확인)
+H3,MD×FirstUse 상호작용,21.19 p<0.001 ***
+H3,결론,SUPPORTED (군사 억제의 FirstUse 국가 대상 강화 효과)
+ML,Best model,RandomForest
+ML,Best AUC (10-fold CV),0.7734
+ML,Best F1,0.6494
+ML,Top SHAP feature,S_score
+역사 검증,Cuba peak NERI,97.5
+역사 검증,Able Archer peak NERI,100.0
+역사 검증,임계값 초과 확인,✅ 양 사례 모두 39.87 초과

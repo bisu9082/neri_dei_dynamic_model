@@ -1,0 +1,19 @@
+﻿case,phase,day_offset,M_military,P_political,T_technical,R_rhetorical,S_systemic,NERI_reconstructed,deterrence_action,deterrence_type,source_archive
+Cuban_Missile_Crisis_1962,Pre-discovery,-10,3,1,3,1,2,43.38,0,None,Wilson Center Digital Archive; Allison (1971) Essence of Decision
+Cuban_Missile_Crisis_1962,Discovery,0,4,3,4,4,3,88.52,0,None,Wilson Center Digital Archive; Allison (1971) Essence of Decision
+Cuban_Missile_Crisis_1962,EXCOMM deliberation,3,4,4,4,4,3,95.82,0,None,Wilson Center Digital Archive; Allison (1971) Essence of Decision
+Cuban_Missile_Crisis_1962,Quarantine declared,8,4,4,3,4,4,97.47,1,Military_MD,Wilson Center Digital Archive; Allison (1971) Essence of Decision
+Cuban_Missile_Crisis_1962,Soviet ships approach,10,4,4,3,4,4,97.47,1,Diplomatic_DD,Wilson Center Digital Archive; Allison (1971) Essence of Decision
+Cuban_Missile_Crisis_1962,Naval standoff,12,4,4,3,4,4,97.47,1,Diplomatic_DD,Wilson Center Digital Archive; Allison (1971) Essence of Decision
+Cuban_Missile_Crisis_1962,Khrushchev message1,18,3,3,2,3,3,72.47,1,Alliance_AD,Wilson Center Digital Archive; Allison (1971) Essence of Decision
+Cuban_Missile_Crisis_1962,Khrushchev message2,19,4,4,2,4,3,90.77,1,Diplomatic_DD,Wilson Center Digital Archive; Allison (1971) Essence of Decision
+Cuban_Missile_Crisis_1962,Resolution agreed,24,2,2,1,2,2,47.48,1,Diplomatic_DD,Wilson Center Digital Archive; Allison (1971) Essence of Decision
+Cuban_Missile_Crisis_1962,Crisis end,37,1,1,0,1,1,22.48,0,None,Wilson Center Digital Archive; Allison (1971) Essence of Decision
+Able_Archer_83,Pre-exercise normal,-7,1,2,1,2,2,42.9,0,None,NSA Archive Docs; Fischer (2006) A Cold War Conundrum; Jones (2016)
+Able_Archer_83,Exercise begins,0,3,2,2,2,3,58.75,0,None,NSA Archive Docs; Fischer (2006) A Cold War Conundrum; Jones (2016)
+Able_Archer_83,WINTEX-CIMEX escalation,2,4,3,3,3,4,83.75,0,None,NSA Archive Docs; Fischer (2006) A Cold War Conundrum; Jones (2016)
+Able_Archer_83,Soviet flash signals,4,4,4,4,4,4,100.0,0,None,NSA Archive Docs; Fischer (2006) A Cold War Conundrum; Jones (2016)
+Able_Archer_83,Soviet nuclear prep alert,5,4,4,4,4,4,100.0,0,None,NSA Archive Docs; Fischer (2006) A Cold War Conundrum; Jones (2016)
+Able_Archer_83,US intelligence concern,6,3,3,3,3,4,79.17,1,Alliance_AD,NSA Archive Docs; Fischer (2006) A Cold War Conundrum; Jones (2016)
+Able_Archer_83,Exercise end — de-escalation,9,2,2,1,2,2,47.48,1,Diplomatic_DD,NSA Archive Docs; Fischer (2006) A Cold War Conundrum; Jones (2016)
+Able_Archer_83,Post-exercise return,14,1,1,0,1,1,22.48,0,None,NSA Archive Docs; Fischer (2006) A Cold War Conundrum; Jones (2016)

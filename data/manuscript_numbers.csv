@@ -1,0 +1,50 @@
+﻿section,variable,value,unit
+Results 6.1,Crisis_NERI_mean,82.1,NERI score (0-100)
+Results 6.1,Crisis_NERI_sd,9.82,NERI score
+Results 6.1,NonCrisis_NERI_mean,27.14,NERI score (0-100)
+Results 6.1,NonCrisis_NERI_sd,6.37,NERI score
+Results 6.1 H1,Welch_t_statistic,41.95,t-stat
+Results 6.1 H1,Welch_p_value,7.59e-45,p-value
+Results 6.1 H1,Cohen_d,8.4591,Cohen's d
+Results 6.1 H1,ROC_AUC_H1,1.0,AUC
+Results 6.1,NERI_Threshold_mu2sd,39.87,NERI score
+Results 6.1,PC1_explained_variance,43.5%,%
+Methods 5.1,ElasticNet_CV_R2,0.672,R²
+Results 6.2,Diplomatic_DD_ITS_DEI_30d,-1.531,NERI points
+Results 6.2,Diplomatic_DD_ITS_p_level,0.6418,p-value
+Results 6.2,Diplomatic_DD_FE_coef,2.993,regression coef
+Results 6.2,Diplomatic_DD_FE_sig,n.s.,significance
+Results 6.2,Military_MD_ITS_DEI_30d,1.602,NERI points
+Results 6.2,Military_MD_ITS_p_level,0.4004,p-value
+Results 6.2,Military_MD_FE_coef,-15.301,regression coef
+Results 6.2,Military_MD_FE_sig,***,significance
+Results 6.2,Economic_ED_ITS_DEI_30d,-1.921,NERI points
+Results 6.2,Economic_ED_ITS_p_level,0.5871,p-value
+Results 6.2,Economic_ED_FE_coef,0.544,regression coef
+Results 6.2,Economic_ED_FE_sig,n.s.,significance
+Results 6.2,Alliance_AD_ITS_DEI_30d,-0.006,NERI points
+Results 6.2,Alliance_AD_ITS_p_level,0.643,p-value
+Results 6.2,Alliance_AD_FE_coef,-1.513,regression coef
+Results 6.2,Alliance_AD_FE_sig,n.s.,significance
+Results 6.2,TWFE_within_R2,0.5689,R²
+Results 6.3,DD_x_NFU_coef,0.0,regression coef
+Results 6.3,DD_x_NFU_p,0.9382,p-value
+Results 6.3,MD_x_FU_coef,21.189,regression coef
+Results 6.3,MD_x_FU_p,2.44e-07,p-value
+Results 6.3,MD_x_FU_sig,***,significance
+Results 6.4,Best_model,RandomForest,model name
+Results 6.4,Best_AUC_mean,0.7734,AUC
+Results 6.4,Best_AUC_sd,0.0737,SD
+Results 6.4,Best_F1_mean,0.6494,F1
+Results 6.4,Best_Precision,0.9156,Precision
+Results 6.4,Best_Recall,0.5173,Recall
+Results 6.4,Best_Brier,0.0549,Brier
+Results 6.4,N_obs_ML,1770,country-months
+Results 6.4,Positive_class_pct,5.7%,%
+Results 6.4,Top1_SHAP_feature,S_score,feature name
+Results 6.4,WLT_mean,0.55,months
+Methods 5.2,Granger_military_p,0.2972,p-value (H0: no Granger causation)
+Results 6.1 / Appendix,Cuba_peak_NERI,97.5,NERI score
+Results 6.1 / Appendix,AbleArcher_peak_NERI,100.0,NERI score
+Results 6.1 / Appendix,Cuba_DA_effect_mean,−20.6,ΔNERI points
+Results 6.1 / Appendix,AbleArcher_DA_effect_mean,−54.6,ΔNERI points
